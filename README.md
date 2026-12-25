@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hello world, I'm ScottJames1998 🧩
 
-<!--
-**ScottJames1998/ScottJames1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer. Enjoy the process.
 
-Here are some ideas to get you started:
+> Database engineer | Ruby. Diving into Zig. Into tea. 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Kotlin & Android, C#, Go & Docker, TypeScript & Node.js, Elixir, C++, TypeScript
+
+### Beyond code
+
+- Never far from basketball
+- Usually outside when the weather cooperates
+
+### Currently
+
+- 🔨 Building a game prototype
+- 🧪 Exploring open source
+
+### Curious about
+
+- self-hosting
+- side projects
+- APIs
+
+### About me
+
+- 🎯 Interested in self-hosting and side projects
+- 📍 Based in Porto Alegre
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
